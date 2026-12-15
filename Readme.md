@@ -64,4 +64,4 @@ Expected output includes android.permission.`INSTALL_PACKAGES: granted=true.`
 - Modifying system partitions, SELinux permissions, and root/boot components can cause bootloops or data loss if mismatched with your ROM or device. Always keep backups and test carefully.
 - only suitable for `onclite` device
   
-Repository: https://github.com/RohitSingh-04/Magisk-Installer
+Repository: https://github.com/Rohiyaa/Magisk-Installer
